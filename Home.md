@@ -2,15 +2,15 @@ This repository hosts NEMO-AMM15 configurations for use on UEA HPC.
 
 Advice on how to install and use can be found in the following pages:
 
-[Installation with Intel compilers](https://github.com/CefasRepRes/CO_AMM15/wiki/...)
+[Installation with Intel compilers](https://github.com/CefasRepRes/CO_AMM7/wiki/Installation-on-Ada)
 
-[Running test cases](https://github.com/CefasRepRes/CO_AMM15/wiki/...)
+[Test cases](https://github.com/CefasRepRes/CO_AMM15/wiki/Test-cases)
 
 For use of NEMO-FABM (for coupling with ERSEM or SPM), please refer to the following repository for necessary source code and reference configurations:
 
 https://github.com/CefasRepRes/NEMO4.0_FABM/
 
-Additional guidance on use of AMM7 configurations can also be found [here](https://github.com/CefasRepRes/CO_AMM7/).
+Additional guidance on use of AMM7 configurations can also be found [here](https://github.com/CefasRepRes/CO_AMM7/wiki/Test-cases).
 
 ---
 
