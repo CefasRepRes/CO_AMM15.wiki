@@ -6,6 +6,8 @@ Advice on how to install and use can be found in the following pages:
 
 [Test cases](https://github.com/CefasRepRes/CO_AMM15/wiki/Test-cases)
 
+**NB. Unless stated otherwise, all information relates to use of [C09_p2.0](https://github.com/CefasRepRes/CO_AMM15/tree/CO9_p2.0) release.** 
+
 For use of NEMO-FABM (for coupling with ERSEM or SPM), please refer to the following repository for necessary source code and reference configurations:
 
 https://github.com/CefasRepRes/NEMO4.0_FABM/
