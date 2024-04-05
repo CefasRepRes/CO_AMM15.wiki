@@ -4,7 +4,7 @@ Advice on how to install and use can be found in the following pages:
 
 [Installation with Intel compilers](https://github.com/CefasRepRes/CO_AMM7/wiki/Installation-on-Ada)
 
-[Test cases](https://github.com/CefasRepRes/CO_AMM15/wiki/Test-cases)
+[Reference cases](https://github.com/CefasRepRes/CO_AMM15/wiki/Reference-cases)
 
 **NB. Unless stated otherwise, all information relates to use of [C09_p2.0](https://github.com/CefasRepRes/CO_AMM15/tree/CO9_p2.0) release.** 
 
